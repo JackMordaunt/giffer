@@ -1,6 +1,6 @@
 module github.com/jackmordaunt/giffer
 
-go 1.20
+go 1.25.0
 
 require (
 	gioui.org v0.0.0-20230224004350-5f818bc5e7f9
@@ -40,5 +40,5 @@ require (
 	golang.org/x/net v0.7.0 // indirect
 	golang.org/x/sys v0.5.0 // indirect
 	golang.org/x/term v0.5.0 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
